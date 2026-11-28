@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/2026-11-26 Refactor 报告.md",
+                "file": "notes/2026-11-26 Refactor Report.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-26 Refactor 报告"
+              "title": "2026-11-26 Refactor Report"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "notes/2026-11-26 Refactor 报告.md",
+                "file": "notes/2026-11-26 Refactor Report.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "notes/2026-11-26 Refactor 报告.md",
+                "file": "notes/2026-11-26 Refactor Report.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "notes/2026-11-26 Refactor 报告.md",
+                "file": "notes/2026-11-26 Refactor Report.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,19 +190,20 @@
   },
   "active": "d354bec677096b6d",
   "lastOpenFiles": [
-    "notes/2026-11-26 Refactor Report.md",
+    "src/pages/BookAppointment.jsx",
     "notes/2026-11-26 Refactor 报告.md",
+    "notes/2026-11-26 Refactor Report.md",
+    "src/components/clinicpart/AppointmentList.scss",
+    "src/components/clinicpart/AppointmentList.jsx",
+    "src/pages/Appointment.jsx",
+    "src/components/clinicpart/Doctor_block.scss",
+    "src/components/clinicpart/Doctor_block.jsx",
+    "src/pages/Doctor_introduction.jsx",
+    "src/components/ui/DoctorCard.scss",
+    "src/components/ui/DoctorCard.jsx",
+    "src/components/clinicpart/Doctor.scss",
+    "src/components/clinicpart/Doctor.jsx",
     "README.md",
-    "src/pages/Doctor.jsx",
-    "dist/assets/index-3s4tisDa.js",
-    "src/api/API.js",
-    "src/api/useload.js",
-    "src/api/apiUrl.js",
-    "dist/assets/index-DZ783Uti.css",
-    "dist/assets/index-DOOloITr.js",
-    "dist/assets/index-COkHhcLc.css",
-    "dist/assets/index-BL9YyKqU.js",
-    "src/api/clinics.js",
     "dist/icons.svg",
     "dist/favicon.svg"
   ]

@@ -1,7 +1,11 @@
 import { NavLink } from "react-router-dom";
 import "./Navbar.scss";
 
-const NAV_ITEMS = [{ to: "/", label: "Dashboard" }];
+const NAV_ITEMS = [
+  { to: "/", label: "Dashboard" },
+  { to: "/appointment", label: "appointment" }
+
+];
 
 function Navbar() {
   return (
