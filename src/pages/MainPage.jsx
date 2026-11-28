@@ -1,32 +1,18 @@
-import apiURL from "../api/apiURL.js";
-import MainPageCard from "../Entity/MainPageCard.jsx";
-import { useEffect, useState } from "react";
+import ClinicList from "../components/clinic/ClinicList.jsx";
+import apiURL from "../api/apiUrl.js";
+import useLoad from "../api/useload.js";
 
 function MainPage() {
-  //Initialization
-  console.log("MainPage is running");
-  const ClinicEndpoint = `${apiURL}/clinic`;
+  const clinicURL = `${apiURL}/clinic`;
+  const [clinic, loadmessages] = useLoad(clinicURL);
 
-  //State
-  const [clinics, setClinics] = useState(null);
-  const apiGet = async (endpoint) => {
-    try {
-      const response = await fetch(endpoint);
-      const result = await response.json();
-      setClinics(result);
-    } catch (error) {
-      console.error("API error:", error);
-    }
-  };
-  useEffect(() => {
-    apiGet(ClinicEndpoint);
-  }, [ClinicEndpoint]);
+  if (loadmessages === null)
+    return (
+      <p className="error">Could not load clinics. Please try again later.</p>
+    );
+  if (clinic === null) return <p>Loading clinics...</p>;
 
-  return (
-    <>
-      <MainPageCard clinic_content={clinics} />
-    </>
-  );
+  return <ClinicList clinics={clinic} />;
 }
 
 export default MainPage;

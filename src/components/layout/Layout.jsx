@@ -3,17 +3,14 @@ import Navbar from "./Navbar.jsx";
 import Footer from "./Footer.jsx";
 import "./Layout.scss";
 
-function Layout(props) {
+function Layout({ children }) {
   return (
     <div className="layout">
-      <div className="content">
-        <div className="sidebar">
-          <Header loggedInUser={props.loggedInUser} />
-
-          <Navbar />
-        </div>
-        <main>{props.children}</main>
-      </div>
+      <aside className="sidebar">
+        <Header />
+        <Navbar />
+      </aside>
+      <main>{children}</main>
       <Footer />
     </div>
   );

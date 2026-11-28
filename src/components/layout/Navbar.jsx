@@ -1,15 +1,18 @@
 import { NavLink } from "react-router-dom";
-
 import "./Navbar.scss";
+
+const NAV_ITEMS = [{ to: "/", label: "Dashboard" }];
 
 function Navbar() {
   return (
     <nav>
-      <>
-        <div className="navItem">
-          <NavLink to="/">Dashboard</NavLink>
+      {NAV_ITEMS.map(({ to, label }) => (
+        <div className="navItem" key={to}>
+          <NavLink to={to} end>
+            {label}
+          </NavLink>
         </div>
-      </>
+      ))}
     </nav>
   );
 }
