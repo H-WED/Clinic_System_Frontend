@@ -3,10 +3,10 @@ import apiURL from "../api/apiUrl.js";
 import useLoad from "../api/useload.js";
 import { useNavigate, useParams } from "react-router-dom";
 
-function Doctor() {
+function ClinicDoctor() {
   // State ---------------------------
   const { id } = useParams();
-  const doctorURL = `${apiURL}/doctor_information/clinic/${id}`;
+  const doctorURL = `${apiURL}/clinic/${id}/doctor_information`;
   const [doctor, loadmessages] = useLoad(doctorURL);
   const navigate = useNavigate();
   // Handlers ------------------------
@@ -22,12 +22,12 @@ function Doctor() {
       <button onClick={() => navigate("/")}>back</button>
       <Doctor_block
         Doctors={doctor}
-        onClick={(clinic) => {
-          navigate(`/Clinic/${clinic.Clinic_ID}`);
+        onClick={(doctorid) => {
+          navigate(`/Doctor/${doctorid}`);
         }}
       />
     </>
   );
 }
 
-export default Doctor;
+export default ClinicDoctor;

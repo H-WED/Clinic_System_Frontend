@@ -1,7 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/layout/Layout.jsx";
 import MainPage from "./pages/MainPage.jsx";
-import Doctor from "./pages/Doctor.jsx";
+import ClinicDoctor from "./pages/ClinicDoctor.jsx";
+import DoctorDiscription from "./pages/DoctorDiscription.jsx";
 
 function App() {
   return (
@@ -9,7 +10,8 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<MainPage />} />
-          <Route path="/Clinic/:id" element={<Doctor />} />
+          <Route path="/Clinic/:id" element={<ClinicDoctor />} />
+          <Route path="/Doctor/:id" element={<DoctorDiscription />} />
         </Routes>
       </Layout>
     </BrowserRouter>

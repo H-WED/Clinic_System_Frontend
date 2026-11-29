@@ -1,10 +1,15 @@
-div.DoctorInformation h1 {
+.DoctorCardContent {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+div.Doctor h1 {
   font-size: 32px;
-  text-align: center;
+  text-align: left;
   line-height: 1.2;
   overflow-wrap: break-word;
-  color: black;
+  color: lightblue;
 }
-div.DoctorInformation p {
-  text-align: center;
+div.Doctor p {
+  text-align: left;
 }
