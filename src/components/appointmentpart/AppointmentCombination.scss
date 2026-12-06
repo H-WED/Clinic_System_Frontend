@@ -1,0 +1,11 @@
+.AppointmentCombination {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+}
+
+.AppointmentCombination > * {
+  min-width: 0;
+  width: 100%;
+}

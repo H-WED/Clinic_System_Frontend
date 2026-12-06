@@ -1,0 +1,73 @@
+div.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.canlender {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 25px;
+  font-weight: 600;
+  padding: 15px;
+}
+.monthpicker:hover {
+  background-color: lightblue;
+}
+
+.yearpicker {
+  user-select: none;
+}
+
+.yearpicker span {
+  cursor: pointer;
+}
+
+.canlender-body {
+  align-items: center;
+}
+.canlender-week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight: 600;
+  height: 50px;
+  gap: 2px;
+}
+
+.canlender-week-days div {
+  display: grid;
+  place-items: center;
+  color: #79788c;
+  gap: 2px;
+}
+
+.canlender-day {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  justify-content: center;
+}
+
+.canlender-day div {
+  border-radius: 5px;
+  width: 100%;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 5px;
+  cursor: pointer;
+  position: relative;
+}
+
+.canlender-day div:hover {
+  background-color: lightgreen;
+}
+
+.canlender-day .today {
+  background-color: lightblue;
+}

@@ -10,7 +10,6 @@ function ClinicDoctor() {
   const [doctor, loadmessages] = useLoad(doctorURL);
   const navigate = useNavigate();
   // Handlers ------------------------
-
   if (loadmessages === null)
     return (
       <p className="error">Could not load doctors. Please try again later.</p>
